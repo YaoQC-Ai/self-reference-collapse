@@ -4,7 +4,7 @@
 **Date:** 2026-09-10
 ﻿**Revision:** v1.1 — 2026-09-18: adds §11, follow-up validation (§11.1–§11.8).
 **Document type:** Exploratory field-experiment report (single-arm, uncontrolled; not peer-reviewed)
-**License:** CC BY 4.0
+**License:** MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE). Earlier versions were CC BY 4.0.
 
 ---
 

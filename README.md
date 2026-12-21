@@ -4,7 +4,7 @@
 **Date:** 2026-09-10
 ﻿**Revision:** v1.1 — 2026-09-18: adds §11, follow-up validation (§11.1–§11.8).
 **Document type:** Exploratory field-experiment report (single-arm, uncontrolled; not peer-reviewed)
-**License:** CC BY 4.0
+**License:** MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE). Earlier versions were CC BY 4.0.
 
 ---
 
@@ -541,7 +541,7 @@ Ticks 20–35 (16 consecutive) show near-verbatim wording; ticks 36–41 (6) sho
 **日期：** 2026-09-10
 ﻿**修订：** v1.1 —— 2026-09-18：新增第 11 节「后续验证」（11.1–11.8）。
 **文档类型：** 探索性现场实验报告（单臂、未受控；未经同行评议）
-**许可：** CC BY 4.0
+**许可：** MITNC-1.0（MIT + NO CLAUDE），见 [LICENSE](LICENSE)。此前版本为 CC BY 4.0。
 
 ---
 
